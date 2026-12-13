@@ -43,7 +43,7 @@ window.MWM_CONFIG = {
   title: "Brunch With Meaning at SqWires",
   date: "Sunday, November 15, 2026",
   category: "Fundraiser",
-  summary: "Join us for brunch at SqWires in Lafayette Square. Puppies will be at the event, and 15% of event proceeds will benefit the APA of Missouri, supporting dogs, cats, and other pets.",
+  summary: "Neighbors and adoptable puppies came together for brunch at SqWires in Lafayette Square in support of the APA of Missouri.",
   mediaType: "image",
   media: "assets/sqwires_brunch_interior.jpg",
   icon: "🍽️"
