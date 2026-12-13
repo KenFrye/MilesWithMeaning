@@ -287,13 +287,17 @@ h1{
 
 .story-gallery{
   display:grid;
-  grid-template-columns:repeat(2,1fr);
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
   gap:14px;
   margin-top:25px;
 }
 
 .story-gallery img{
+  display:block;
   width:100%;
+  max-width:100%;
+  height:auto;
   border-radius:16px;
 }
 
@@ -341,7 +345,7 @@ footer{
 @media(max-width:620px){
   .highlight-grid{grid-template-columns:1fr}
   .story-content,.story-header{padding:24px}
-  .story-gallery{grid-template-columns:1fr}
+  .story-gallery{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
@@ -359,7 +363,7 @@ footer{
 
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="index.html#campaigns">Current Campaigns</a>
+        <a href="reflections.html">Reflections</a>
         <a href="highlights.html">Highlights</a>
         <a href="index.html#partners">Partners</a>
         <a class="donate" href="index.html#donate">Donate</a>
