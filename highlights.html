@@ -507,9 +507,16 @@ footer{
     if(Array.isArray(item.gallery) && item.gallery.length){
       galleryHtml =
         '<div class="story-gallery">' +
-        item.gallery.map(src =>
-          '<img src="' + src + '" alt="">'
-        ).join("") +
+        item.gallery.map(entry => {
+          const photo = typeof entry === "string" ? {src: entry} : entry;
+          const escapeAttr = value => String(value ?? "").replace(/[&<>"']/g, char =>
+            ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]
+          );
+          const size = Number.isInteger(photo.width) && Number.isInteger(photo.height)
+            ? ' width="' + photo.width + '" height="' + photo.height + '"' : "";
+          return '<img src="' + escapeAttr(photo.src) + '" alt="' +
+            escapeAttr(photo.alt) + '"' + size + ' loading="lazy" decoding="async">';
+        }).join("") +
         '</div>';
     }
 

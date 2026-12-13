@@ -46,7 +46,39 @@ window.MWM_CONFIG = {
   summary: "Neighbors and adoptable puppies came together for brunch at SqWires in Lafayette Square in support of the APA of Missouri.",
   mediaType: "image",
   media: "assets/sqwires_brunch_interior.jpg",
-  icon: "🍽️"
+  icon: "🍽️",
+  story: [
+    {
+      heading: "Brunch, neighbors and puppies",
+      text: "On November 15, neighbors joined us at SqWires in Lafayette Square for Brunch With Meaning in support of the APA of Missouri. The puppies made themselves right at home. Thank you to SqWires, the APA and everyone who came out."
+    }
+  ],
+  gallery: [
+    {
+      "src": "assets/sqwires-brunch-2026-01.webp",
+      "alt": "A man holding two puppies, one nuzzling his cheek.",
+      "width": 780,
+      "height": 1040
+    },
+    {
+      "src": "assets/sqwires-brunch-2026-02.webp",
+      "alt": "Two brunch guests each holding a puppy.",
+      "width": 780,
+      "height": 1040
+    },
+    {
+      "src": "assets/sqwires-brunch-2026-03.webp",
+      "alt": "A woman wearing glasses holding a puppy.",
+      "width": 780,
+      "height": 1040
+    },
+    {
+      "src": "assets/sqwires-brunch-2026-04.webp",
+      "alt": "Two women at SqWires holding puppies face to face.",
+      "width": 780,
+      "height": 1040
+    }
+  ]
 },
     {
       slug: "community-impact",
